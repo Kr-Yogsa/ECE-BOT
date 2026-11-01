@@ -1,0 +1,20 @@
+# Web server
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+gunicorn==23.0.0
+starlette>=0.40.0
+pydantic>=2.9.0
+
+# Auth and HTTP integrations
+PyJWT==2.12.1
+requests==2.33.1
+
+# Database
+psycopg[binary]>=3.2,<3.3
+SQLAlchemy>=2.0,<2.1
+
+# Chat intent model
+scikit-learn==1.7.2
+
+# MQTT telemetry worker
+paho-mqtt==2.1.0
