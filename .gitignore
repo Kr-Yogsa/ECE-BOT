@@ -7,7 +7,7 @@ iot/esp8266_plc_hivemq_bridge
 *.pyc
 .env
 .env.dummy
-.env.example
+!.env.example
 .idea/
 test.py
 .agents
