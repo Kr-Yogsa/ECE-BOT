@@ -6,6 +6,8 @@ iot/esp8266_mqtt_sensor
 iot/esp8266_plc_hivemq_bridge
 *.pyc
 .env
+.env.dummy
 .env.example
 .idea/
 test.py
+.agents
